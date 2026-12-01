@@ -1,0 +1,30 @@
+{
+  "model": "X-T3",
+  "slug": "x-t3",
+  "processor": "Unknown",
+  "file": "FWUP0019.DAT",
+  "version": "5.17",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "9f2c75fd8a16a1d71b9218f6dbd3144b1f11820bcecd3a9608c8cda9f25f95a3",
+  "streams": [
+    {
+      "file": "stream_00_0x260274.bin",
+      "offsetHex": "0x260274",
+      "wordBits": 32,
+      "baseHex": "0xf21000",
+      "entryHex": "0x11474f0",
+      "gzName": "stream_00_0x260274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x540274.bin",
+      "offsetHex": "0x540274",
+      "wordBits": 32,
+      "baseHex": "0x1b4e000",
+      "entryHex": "0x1b5d588",
+      "gzName": "stream_01_0x540274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
